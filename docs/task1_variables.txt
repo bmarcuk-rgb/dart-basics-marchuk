@@ -1,0 +1,31 @@
+﻿=== Dart Variables & Types Demo ===
+
+--- Числа ---
+int 4, double 88.5, num 4.5 (double)
+7 ~/ 2 = 3, 7 % 2 = 1, 7 / 2 = 3.5
+int.parse("42") + 1 = 43; double.tryParse("x") = null
+88.5.round() = 89, toStringAsFixed(1) = 0.7, 255 у hex = ff
+
+--- Рядки ---
+Привіт, Богдан! Довжина імені: 6
+Багаторядковий
+  рядок у Dart
+Екранування: 'лапки', табуляція[	], сирий рядок: C:\new\table
+upper: БОГДАН, contains("дан"): true, split: [a, b, c]
+StringBuffer: Dart · Flutter · MQTT
+
+--- Логіка ---
+склав: true, з відзнакою: false, склав && !відзнака: true
+тернарний: зараховано
+
+--- Колекції ---
+List [91, 88, 94, 79], сума 352
+Set {Dart, Git} (розмір 2)
+Map {DART: 4, IOT: 4, NET: 3}, кредитів усього 11
+collection if/for: [A:91, A:94], spread: [91, 88, 100]
+
+--- Null safety ---
+middleName ?? "—": —, довжина ?.: null
+після ??=: Ігорович, довжина: 8
+late: обчислено ліниво
+maybe["b"] ?? 0 = 0, maybe["a"]! = 1

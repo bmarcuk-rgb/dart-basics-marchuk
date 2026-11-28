@@ -1,0 +1,16 @@
+00:00 +0: test\models_test.dart: Student fullName, gpa, складені курси
+00:00 +1: test\utils_test.dart: функції sum, average, formatName
+00:00 +2: test\utils_test.dart: функції sum, average, formatName
+00:00 +3: test\utils_test.dart: функції sum, average, formatName
+00:00 +4: test\models_test.dart: Student JSON туди й назад
+00:00 +5: test\models_test.dart: Student JSON туди й назад
+00:00 +6: test\utils_test.dart: функції замикання зберігає стан
+00:00 +7: test\models_test.dart: Student gpa порожнього студента = 0
+00:00 +8: test\utils_test.dart: Calculator операції і помилки без винятків
+00:00 +9: test\utils_test.dart: Calculator операції і помилки без винятків
+00:00 +10: test\utils_test.dart: Calculator операції і помилки без винятків
+00:00 +11: test\models_test.dart: University CRUD і передумови поліморфізм: різні ролі в одному списку
+00:00 +12: test\utils_test.dart: DataProcessor парні, частота слів (кирилиця)
+00:00 +13: test\utils_test.dart: DataProcessor сортування за GPA, групування, перетин
+00:00 +14: test\utils_test.dart: DataProcessor звіт по курсах і CSV з пошкодженим рядком
+00:00 +15: All tests passed!
