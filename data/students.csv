@@ -1,0 +1,9 @@
+id;firstName;lastName;birthDate;year;grades;skills
+S01;Богдан;Марчук;2006-05-17;3;PRG1:91|DART:88|IOT:94|NET:79;Dart,Flutter,MQTT,Git
+S02;Олена;Гнатюк;2006-09-03;3;PRG1:84|DART:72|NET:90;Dart,SQL,Figma
+S03;Ігор;Савчук;2007-01-28;2;PRG1:58|NET:66;C#,Linux
+S04;Марта;Ковальчук;2005-12-11;3;PRG1:97|DART:95|IOT:89|QA:92;Dart,Flutter,Testing
+S05;Денис;Бойчук;2007-06-30;2;PRG1:76|IOT:61;Python,MQTT
+S06;Віра;Лисенко;2006-03-21;3;PRG1:68|DART:55|NET:73;Java,Git
+пошкоджений рядок без полів
+S07;Андрій;Ткач;2007-10-05;2;PRG1:88|IOT:93;C,Arduino,MQTT
